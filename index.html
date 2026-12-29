@@ -38,17 +38,22 @@ a:focus-visible{outline:3px solid #7a3a08;outline-offset:3px}
 <img class="logo" src="logo.png" alt="" width="128" height="128">
 <h1>Montreal Quest</h1>
 <p>La ville devient ton nouveau terrain de jeu !</p>
-<a class="mail" href="mailto:info@montrealquest.com"><svg viewBox="0 0 24 18" width="22" height="17" fill="#d57323" aria-hidden="true"><path d="M2 0h20a2 2 0 0 1 2 1.800L12 10.500 0 1.800A2 2 0 0 1 2 0zM0 4.300V16a2 2 0 0 0 2 2h20a2 2 0 0 0 2-2V4.300L12 13z"/></svg>info@montrealquest.com</a>
-<a class="b" href="https://app.montrealquest.com/?l=fr" aria-label="L’app s’en vient, promis (App)"><img src="app.png" alt="" width="48" height="48"><span>L’app s’en vient, promis</span></a>
-<a class="b" href="https://newsletter.montrealquest.com" aria-label="Newsletter qui sait tout (Newsletter)"><img src="newsletter.png" alt="" width="48" height="48"><span>Newsletter qui sait tout</span></a>
-<a class="b" href="https://discord.gg/qhaAnY3FsA" aria-label="Rejoins la gang (Discord)"><img src="discord.png" alt="" width="48" height="48"><span>Rejoins la gang</span></a>
-<a class="b" href="https://www.tiktok.com/@montreal_quest" aria-label="Encore un, pis on dort (TikTok)"><img src="tiktok.png" alt="" width="48" height="48"><span>Encore un, pis on dort</span></a>
-<a class="b" href="https://www.instagram.com/montreal_quest/" aria-label="Tes plans de samedi (Instagram)"><img src="instagram.png" alt="" width="48" height="48"><span>Tes plans de samedi</span></a>
-<a class="b" href="https://www.youtube.com/@montreal_quest" aria-label="Montréal, ça bouge (YouTube)"><img src="youtube.png" alt="" width="48" height="48"><span>Montréal, ça bouge</span></a>
-<a class="b" href="https://www.threads.com/@montreal_quest" aria-label="Viens jaser avec nous (Threads)"><img src="threads.png" alt="" width="48" height="48"><span>Viens jaser avec nous</span></a>
-<a class="b g" href="https://www.facebook.com/groups/1739430600884594" aria-label="Montréal te stresse ? (groupe d’entraide Facebook)"><img src="facebook.png" alt="" width="48" height="48"><span>Montréal te stresse ?<small>Pose ta question, on t’aide</small><small>Même ta tante est là</small></span></a>
-<a class="b" href="https://www.facebook.com/profile.php?id=61595441608037" aria-label="Notre page Facebook (Facebook)"><img src="facebook.png" alt="" width="48" height="48"><span>Notre page Facebook</span></a>
-<a class="fr" href="https://en.montrealquest.com" lang="en">English</a>
+<a data-c="courriel" class="mail" href="mailto:info@montrealquest.com"><svg viewBox="0 0 24 18" width="22" height="17" fill="#d57323" aria-hidden="true"><path d="M2 0h20a2 2 0 0 1 2 1.800L12 10.500 0 1.800A2 2 0 0 1 2 0zM0 4.300V16a2 2 0 0 0 2 2h20a2 2 0 0 0 2-2V4.300L12 13z"/></svg>info@montrealquest.com</a>
+<a data-c="app" class="b" href="https://app.montrealquest.com/?l=fr" aria-label="L’app s’en vient, promis (App)"><img src="app.png" alt="" width="48" height="48"><span>L’app s’en vient, promis</span></a>
+<a data-c="newsletter" class="b" href="https://newsletter.montrealquest.com" aria-label="Newsletter qui sait tout (Newsletter)"><img src="newsletter.png" alt="" width="48" height="48"><span>Newsletter qui sait tout</span></a>
+<a data-c="discord" class="b" href="https://discord.gg/qhaAnY3FsA" aria-label="Rejoins la gang (Discord)"><img src="discord.png" alt="" width="48" height="48"><span>Rejoins la gang</span></a>
+<a data-c="tiktok" class="b" href="https://www.tiktok.com/@montreal_quest" aria-label="Encore un, pis on dort (TikTok)"><img src="tiktok.png" alt="" width="48" height="48"><span>Encore un, pis on dort</span></a>
+<a data-c="instagram" class="b" href="https://www.instagram.com/montreal_quest/" aria-label="Tes plans de samedi (Instagram)"><img src="instagram.png" alt="" width="48" height="48"><span>Tes plans de samedi</span></a>
+<a data-c="youtube" class="b" href="https://www.youtube.com/@montreal_quest" aria-label="Montréal, ça bouge (YouTube)"><img src="youtube.png" alt="" width="48" height="48"><span>Montréal, ça bouge</span></a>
+<a data-c="threads" class="b" href="https://www.threads.com/@montreal_quest" aria-label="Viens jaser avec nous (Threads)"><img src="threads.png" alt="" width="48" height="48"><span>Viens jaser avec nous</span></a>
+<a data-c="facebook-groupe" class="b g" href="https://www.facebook.com/groups/1739430600884594" aria-label="Montréal te stresse ? (groupe d’entraide Facebook)"><img src="facebook.png" alt="" width="48" height="48"><span>Montréal te stresse ?<small>Pose ta question, on t’aide</small><small>Même ta tante est là</small></span></a>
+<a data-c="facebook-page" class="b" href="https://www.facebook.com/profile.php?id=61595441608037" aria-label="Notre page Facebook (Facebook)"><img src="facebook.png" alt="" width="48" height="48"><span>Notre page Facebook</span></a>
+<a data-c="langue" class="fr" href="https://en.montrealquest.com" lang="en">English</a>
 </main>
+<script>(()=>{if(navigator.webdriver||/[?&]essai/.test(location.search))return;
+const a=navigator.userAgent,r=(document.referrer.split('/')[2]||'').toLowerCase(),
+o=/Barcelona/.test(a)||/threads\.(net|com)$/.test(r)?'threads':/Instagram/.test(a)||/instagram\.com$/.test(r)?'instagram':/TikTok|musical_ly|Bytedance|BytedanceWebview/i.test(a)||/tiktok\.com$/.test(r)?'tiktok':/FBAN|FBAV|FB_IAB/.test(a)||/facebook\.com$/.test(r)?'facebook':/youtube\.com$/.test(r)?'youtube':/discord(app)?\.com$/.test(r)?'discord':/(^|\.)google\./.test(r)&&!/mail/.test(r)?'google':/mail\.|outlook/.test(r)?'courriel':/montrealquest\.(com|ca)$/.test(r)?'site':r?'autre':'direct',
+c=b=>{try{navigator.sendBeacon('https://sarksnxzwjywdqzgossm.supabase.co/rest/v1/rpc/link_hit?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNhcmtzbnh6d2p5d2Rxemdvc3NtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODU3NDAxMzUsImV4cCI6MjEwMTMxNjEzNX0.JxaqNBCfd8wopKZp-5ostPCleRqwpOmEwiD4IYxmP4Y','fr|'+b+'|'+o)}catch{}};
+c('visite');addEventListener('click',e=>{const l=e.target.closest('a[data-c]');if(l)c(l.dataset.c)})})()</script>
 </body>
 </html>
